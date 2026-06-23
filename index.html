@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>합쳐서 100</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="hud" aria-label="게임 정보">
+        <div>
+          <span class="label">점수</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">남은 시간</span>
+          <strong id="time">60</strong>
+        </div>
+        <button id="restart" class="icon-button" type="button" aria-label="다시 시작">
+          ↻
+        </button>
+      </section>
+
+      <section class="playfield" aria-label="합쳐서 100 게임">
+        <div class="cloud cloud-a"></div>
+        <div class="cloud cloud-b"></div>
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+
+        <button id="balloon" class="balloon" type="button" aria-label="풍선 숫자">
+          <span id="target-number">7</span>
+        </button>
+      </section>
+
+      <section class="number-tray" aria-label="선택 숫자">
+        <div id="choices" class="choices"></div>
+      </section>
+
+      <section id="game-over" class="overlay hidden" aria-label="게임 종료">
+        <div class="dialog">
+          <span class="label">최종 점수</span>
+          <strong id="final-score">0</strong>
+          <button id="play-again" type="button">다시 하기</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
